@@ -8,7 +8,6 @@ seaborn
 matplotlib
 pyarrow
 openpyxl
-sqlite
 pyyaml
 boto
 requests
